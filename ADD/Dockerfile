@@ -10,4 +10,5 @@ RUN rm -rf /usr/share/nginx/html/*
 COPY index.html /usr/share/nginx/html/index.html
 ADD https://raw.githubusercontent.com/AIOPS-Prudhvi/roboshop-dev-infra/main/00-vpc/main.tf /tmp/main.tf
 EXPOSE 80
+RUN sleep 30
 CMD ["nginx", "-g", "daemon off;"]
