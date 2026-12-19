@@ -3,7 +3,7 @@ LABEL author="prudhvi" \
       course="docker" \
       duration="10hr" 
 ENV course="aiops" \
-    trainer="shivakumar"
+    trainer="shivakumar" \
     duration="120hrs"      
 RUN dnf install nginx -y
 RUN rm -rf /usr/share/html/*
