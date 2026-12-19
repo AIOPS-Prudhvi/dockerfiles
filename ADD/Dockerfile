@@ -1,5 +1,3 @@
-https://github.com/AIOPS-Prudhvi/roboshop-dev-infra/blob/main/00-vpc/main.tf
-
 FROM almalinux:9
 LABEL author="prudhvi" \
       course="docker" \
