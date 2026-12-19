@@ -1,0 +1,14 @@
+FROM almalinux:9
+RUN useradd roboshop
+LABEL author="prudhvi" \
+      course="docker" \
+      duration="10hr" 
+ENV course="aiops" \
+    trainer="shivakumar" \
+    duration="120hrs"      
+RUN dnf install nginx -y
+RUN rm -rf /usr/share/html/*
+COPY index.html /usr/share/nginx/html/index.html
+EXPOSE 80
+USER roboshop
+CMD ["nginx", "-g", "deamon off;"]
